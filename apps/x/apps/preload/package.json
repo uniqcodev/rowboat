@@ -10,7 +10,7 @@
     "@x/shared": "workspace:*"
   },
   "devDependencies": {
-    "electron": "^39.2.7",
-    "esbuild": "^0.24.2"
+    "electron": "^39.8.4",
+    "esbuild": "^0.28.0"
   }
 }
